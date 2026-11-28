@@ -57,7 +57,7 @@ public class Jm implements ClientModInitializer {
 
     static void hud2(GuiGraphicsExtractor g) {
         Minecraft m = Minecraft.getInstance();
-        if (m.level == null || m.player == null || m.options.hideGui) return;
+        if (m.level == null || m.player == null) return;
         Fx.worldHud(g, m);
         if (!Cfg.mini) return;
 
