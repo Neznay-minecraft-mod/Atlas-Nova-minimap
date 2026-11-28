@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "jmlite",
+  "version": "1.0.1",
+  "name": "Atlas Nova",
+  "description": "Minimap and fullscreen map: markers, drawing, 3D view, path arrows. Press J.",
+  "authors": ["Yulia"],
+  "icon": "assets/jmlite/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["jm.Jm"] },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "fabric-api": "*"
+  }
+}
